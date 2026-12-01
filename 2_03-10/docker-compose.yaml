@@ -1,13 +1,9 @@
 services:
   frontend:
-    build:
-      context: ..
-      dockerfile: 2_03-10/Dockerfile.frontend
+    image: breakofeve/frontend
     ports:
       - 5001:5001
   backend:
-    build:
-      context: ..
-      dockerfile: 2_03-10/Dockerfile.backend
+    image: breakofeve/backend
     ports:
       - 8080:8080
