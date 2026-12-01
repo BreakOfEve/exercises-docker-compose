@@ -22,6 +22,8 @@ services:
     environment:
       POSTGRES_PASSWORD: example
     container_name: db
+    volumes:
+      - ./database:/var/lib/postgresql
   adminer:
     image: adminer:5
     restart: unless-stopped
